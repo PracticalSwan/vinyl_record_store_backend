@@ -1,5 +1,7 @@
 # Vinyl Record Store Backend
 
+> **Completed November 2, 2026.** This repository preserves the course source. The former hosted demo and classroom database were retired.
+
 The API service behind the **Vinyl Record Store Recommender System**, an academic project for CSX4207 (Decision Support and Recommender Systems) at Assumption University. It is a Next.js application that serves the vinyl catalog, powers explainable recommendations, and manages authenticated customer state for the Groovehaus storefront.
 
 ## About
@@ -92,11 +94,11 @@ The sealed v3 research dataset remains unchanged at 2,305 source products. The c
 
 Artwork enrichment is also presentation-only. The sealed dataset contributes 176 structured artwork records among the visible rows, and the reviewed supplemental overlay adds Cover Art Archive artwork to 1,124 more records, for 1,300/2,259 visible records with artwork (57.55%). Supplemental artwork is accepted only after a unique MusicBrainz album release-group match (score >= 95, exact normalized title, strong artist match) and a successful image validation through the production artwork proxy. It never overrides sealed structured artwork. Because a MusicBrainz release group can contain multiple editions, supplemental artwork is representative album artwork, not evidence of the exact Amazon pressing. Unresolved records remain without guessed artwork. The resumable enrichment command is `npm run catalog:presentation:artwork`.
 
-## Netlify production
+## Archival status
 
-The production API is `https://groovehaus-api.netlify.app/`, deployed as the GitHub-linked `groovehaus-api` Netlify project from this repository's only branch, `master`, using `netlify.toml` and Netlify's native Next.js runtime. Production uses MongoDB/v3 Profile C and stores `MONGODB_URI`, `AUTH_SECRET`, administrator hashes/salts, and all other sensitive values only in Netlify environment variables.
+The course deliverable is complete. The Netlify storefront and API and the classroom MongoDB database were retired; the demo accounts are no longer available online. Deployment files are retained for historical reference. Rebuilding the MongoDB-backed demonstration requires separately provisioned services, credentials and approved source data.
 
-Set `FRONTEND_ORIGIN` to the exact production storefront origin, `AUTH_COOKIE_SECURE=true`, and `ARTWORK_CACHE_DIR=/tmp/groovehaus-artwork-images`. Profile C sets `PERS_ME_ENDPOINT`, `PERS_PROFILE_DOMAIN`, `PERS_PREFERENCE_RANKING`, `PERS_NEGATIVE_FEEDBACK`, `PERS_BEHAVIORAL_RANKING`, `PERS_POPULARITY`, `PERS_ITEM_CF`, and `PERS_HYBRID` to `true` in the production environment while committed defaults stay off. The companion storefront proxies `/api/*` through its own Netlify origin, so browser sessions remain first-party.
+Use the local setup above to inspect the application with the companion API and its bundled seed catalog. This is an academic demonstration, not a live store or a validated recommendation-quality claim.
 
 ## Showcase accounts
 
