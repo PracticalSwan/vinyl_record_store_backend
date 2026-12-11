@@ -1,18 +1,12 @@
-# Backend Documentation
+# Groovehaus backend documentation
 
-These files document the deployed catalog/recommendation API, active versioned MongoDB dataset, presentation overlay, signed authentication, customer-state mutation boundary, and Netlify production state.
+This is the technical reference for the completed catalog and recommendation API. Hosting and the classroom database are retired. Start with the [local seed-mode setup](../README.md#try-it-locally).
 
-- `PROJECT_CONTEXT.md`: canonical backend status and boundaries.
-- `BACKEND_REQUIREMENTS.md`: requirements and implementation status.
-- `API_CONTRACT_PLAN.md`: current routes, validation, and response shapes.
-- `DATA_MODEL_PLAN.md`: seed shape, implemented Mongoose models, indexes, privacy, and active/deferred write boundaries.
-- `AMAZON_REVIEWS_DATA_INTEGRATION_PLAN.md`: authoritative DATA-00 through DATA-15 implementation record, provenance contract, exact counts, activation/rollback runbook, and recommender-work gate.
-- `RECOMMENDER_SYSTEM_PLAN.md`: implemented content/demo, preference, behavior, popularity, and hybrid scoring, explanations, diversity, restricted showcase, session-owned fallback, and exact feedback rules.
-- `ARCHITECTURE_PLAN.md`: current modules and request flow.
-- `EVALUATION_PLAN.md`: automated behavior checks, implemented offline protocol, and the active evidence boundary.
-- `FUTURE_IMPLEMENTATION_PLAN.md`: completed BFP-01/02/03/04/06/07/08/09 and PERS-00 through PERS-09 records plus remaining deferred work; recommender selection stays as a historical on-hold placeholder.
-- `PERSONALIZATION_IMPLEMENTATION_PLAN.md`: PERS-00 through PERS-09 completed through 2026-08-13; ranking flags remain default-off and no quality claim is made.
-- `ROADMAP.md` and `TASK_BACKLOG.md`: completed consolidation, production deployment/presentation hardening, cleanup, and deferred work.
-- `DECISION_LOG.md`, `RISK_REGISTER.md`, and `SETUP_LATER.md`: durable decisions, risks, and unstarted setup.
+- [Project context](PROJECT_CONTEXT.md) and [architecture](ARCHITECTURE_PLAN.md): source and request flow.
+- [API contract](API_CONTRACT_PLAN.md) and [data model](DATA_MODEL_PLAN.md): endpoints, validation, storage, and privacy.
+- [Dataset integration](AMAZON_REVIEWS_DATA_INTEGRATION_PLAN.md): provenance, catalog versions, activation, and rollback.
+- [Course recommender methodology](PROFESSOR_RECOMMENDER_COMPLIANCE.md) and [system plan](RECOMMENDER_SYSTEM_PLAN.md): algorithms, fallbacks, and optional settings.
+- [Evaluation notes](EVALUATION_PLAN.md): test coverage, offline methodology, and evidence limits.
+- [Companion frontend](https://github.com/PracticalSwan/vinyl_record_store_frontend): storefront source and client documentation.
 
-Update the frontend contract when a shared path or response shape changes.
+Numbered plans and historical benchmark reports are retained as evidence, not current deployment instructions.
